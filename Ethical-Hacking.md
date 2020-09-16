@@ -1,4 +1,13 @@
 # **Lab 1-2**
+### **Google Hacking:**
+Using Google to search for information about companies is a useful way to find information on possible targets to possibly social engineer or phish your way into their system. Sometimes companies may even leave text files or databases open on the internet for any potential attacker to get into. 
+
+### **Example of Commands:** 
+* `website:champlain.edu file:pdf`
+* `website:champlain.edu intext:password`
+* `website:champlain.edu intitle:Cybersecurity inurl:Program`
+
+Useful Site For Extra Commands: https://ahrefs.com/blog/google-advanced-search-operators/
 
 # **Lab 2-2**
 Helpful commands: https://hackertarget.com/nmap-cheatsheet-a-quick-reference-guide/
