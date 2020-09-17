@@ -18,3 +18,8 @@ Helpful commands: https://hackertarget.com/nmap-cheatsheet-a-quick-reference-gui
 * `nmap -sS 192.168.4.1` - TCP SYN Scan
 * `nmap -A 192.168.4.1` - OS Detection Scan
 * `nmap -sV -p 1-1000 192.168.4.1` - Using -sV will detect services on the network and -p is the port or port range
+* `nmap -sT 192.168.4.1` - 
+* `nmap -sL 192.168.4.1` - 
+* `nmap -sn 192.168.4.1` -
+* `nmap -p 1-1000` - 
+* `nmap -PS 192.168.4.1` -
