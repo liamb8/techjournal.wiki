@@ -1,5 +1,5 @@
 # Tech Journal
-* [[Eth Hack]]
+* [[Ethical Hacking]]
 * [[SEC-350]]
 * [[Networking]]
 
