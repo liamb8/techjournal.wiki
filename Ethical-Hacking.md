@@ -71,14 +71,14 @@ Uses hydra to login using ssh using the username duaine.dunston and the differen
 When using ncrack and hydra syntax matters if you don't use the correct username syntax then you won't be able to login since it only tries that username.  
 
 # **Lab 5-1**
-Start Metasploit by using `msfconsole`
+Start Metasploit by using `msfconsole`  
 
-Search metasploit:
-`help search`
-`search usermap_script (module name)`
+Search metasploit:  
+`help search`  
+`search usermap_script (module name)`  
 
-Configure Modules:
-`use /auxillary/scanner/ftp/ftp_login (directory of module)`
-`show options` - show the different module options which can be set
-`set USERNAME msfadmin` - sets the username as msfadmin
-`exploit` - starts the module and runs the options that were set
+Configure Modules:  
+`use /auxillary/scanner/ftp/ftp_login (directory of module)`  
+`show options` - show the different module options which can be set  
+`set USERNAME msfadmin` - sets the username as msfadmin  
+`exploit` - starts the module and runs the options that were set  
