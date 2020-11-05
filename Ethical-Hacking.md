@@ -82,3 +82,11 @@ Configure Modules:
 `show options` - show the different module options which can be set  
 `set USERNAME msfadmin` - sets the username as msfadmin  
 `exploit` - starts the module and runs the options that were set  
+
+# **Lab 6-1**
+
+
+# **Lab 9-1**
+
+
+# **Lab 10-1**
