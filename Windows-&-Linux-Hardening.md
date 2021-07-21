@@ -1,1 +1,15 @@
 # Week 1 - Linux User Accounts
+
+### Commands:
+`useradd -m -d /home/barry` - Creates home directory for user  
+`useradd -m -d /home/barry -k /etc/skel/` Creates a folder that contains any files or folder that you want set up default for the user.  
+`ls -ld /home/barry` - looks at permissions for that directory  
+`chmod 700 /home/lbarry/` - Revokes permissions so others can't see directory  
+`change -l lbarry` - Gives password permissions  
+
+### Password Settings:
+`vi /etc/login.defs` - Password settings  
+`PASSM_MAX_DAYS 90` - Max number of days a password may be used  
+`PASS_MIN_DAYS 14` - Amount of days that need to pass until password can be changed again    
+`PASS_WARN_AGE 7` - Amount of days before a password expires to give a warning    
+**Reboot for changes to take effect**  
