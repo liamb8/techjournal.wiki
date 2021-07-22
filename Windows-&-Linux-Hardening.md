@@ -21,10 +21,19 @@ Edit file in directory `/etc/ssh/sshd_config`
 issue.net file stored in `/etc` contains the warning message  
 ![](https://github.com/liamb8/techjournal/blob/master/warning.JPG)  
 
-### Password Policy
-Directory on CentOS: `/etc/pam.d/system-auth`  
-Driectory on Ubuntu: `/etc/pam.d/common-password`  
+### Password Policy 
+Edit file in directory: `/etc/pam.d/common-password`  
 ![](https://github.com/liamb8/techjournal/blob/master/passpolicy.JPG)
+
+### Account Lockout Setting
+Edit file in directory: `/etc/pam.d/common-auth`  
+![](https://github.com/liamb8/techjournal/blob/master/acclockout.PNG)
+
+### SSH Settings: 
+Edit file in directory: `/etc/hosts.allow`  
+Add the following after the comments: (Example) `sshd: 192.168.1.2 192.168.100. 10.237.237.0/24` - Edit hosts.allow file first the the hosts.deny
+
+Add in the file hosts.deny in the same directory `ALL : ALL` below the comments
 
 
 
