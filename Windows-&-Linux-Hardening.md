@@ -15,7 +15,17 @@
 **Reboot for changes to take effect**  
 
 ### SSH Warning Message
-Edit file in directory `/etc/ssh/sshd_config`
-![](https://imgur.com/a/wSkPh2R)
+Edit file in directory `/etc/ssh/sshd_config`  
+![](https://github.com/liamb8/techjournal/blob/master/image.png)
+
+issue.net file stored in `/etc` contains the warning message  
+![](https://github.com/liamb8/techjournal/blob/master/warning.JPG)
+
+### Password Policy
+Directory on CentOS: `/etc/pam.d/system-auth`  
+Driectory on Ubuntu: `/etc/pam.d/common-password`
+![](https://github.com/liamb8/techjournal/blob/master/passpolicy.JPG)
+
+
 
 
