@@ -16,14 +16,14 @@
 
 ### SSH Warning Message
 Edit file in directory `/etc/ssh/sshd_config`  
-![](https://github.com/liamb8/techjournal/blob/master/image.png)
+![](https://github.com/liamb8/techjournal/blob/master/image.PNG)  
 
 issue.net file stored in `/etc` contains the warning message  
-![](https://github.com/liamb8/techjournal/blob/master/warning.JPG)
+![](https://github.com/liamb8/techjournal/blob/master/warning.JPG)  
 
 ### Password Policy
 Directory on CentOS: `/etc/pam.d/system-auth`  
-Driectory on Ubuntu: `/etc/pam.d/common-password`
+Driectory on Ubuntu: `/etc/pam.d/common-password`  
 ![](https://github.com/liamb8/techjournal/blob/master/passpolicy.JPG)
 
 
