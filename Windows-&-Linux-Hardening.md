@@ -13,3 +13,9 @@
 `PASS_MIN_DAYS 14` - Amount of days that need to pass until password can be changed again    
 `PASS_WARN_AGE 7` - Amount of days before a password expires to give a warning    
 **Reboot for changes to take effect**  
+
+### SSH Warning Message
+Edit file in directory `/etc/ssh/sshd_config`
+![](https://imgur.com/a/wSkPh2R)
+
+
