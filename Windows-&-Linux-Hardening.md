@@ -36,5 +36,17 @@ Add the following after the comments: (Example) `sshd: 192.168.1.2 192.168.100. 
 Add in the file hosts.deny in the same directory `ALL : ALL` below the comments
 
 
+# Week 2 - Linux Hardening
 
+### Sudo Hardening
 
+![](https://github.com/liamb8/techjournal/blob/master/visudo1.JPG)
+![](https://github.com/liamb8/techjournal/blob/master/visudo2.JPG)
+![](https://github.com/liamb8/techjournal/blob/master/visudo3.JPG)
+
+### Fail2ban
+![](https://github.com/liamb8/techjournal/blob/master/fail2ban.JPG)  
+Use `systemctl reload fail2ban` after editing config file
+
+### Security Check Bash Script
+![](https://github.com/liamb8/techjournal/blob/master/secCheck.JPG)
