@@ -50,3 +50,25 @@ Use `systemctl reload fail2ban` after editing config file
 
 ### Security Check Bash Script
 ![](https://github.com/liamb8/techjournal/blob/master/secCheck.JPG)
+
+
+# Windows Hardening
+
+### Password Policy
+![](https://github.com/liamb8/techjournal/blob/master/vmware_k3vFBedTmj.png)
+
+### Account Lockout Policy
+![](https://github.com/liamb8/techjournal/blob/master/vmware_VAHUN8axvB.png)
+
+### Audit Policy
+![](https://github.com/liamb8/techjournal/blob/master/vmware_27lKSh1nnM.png)
+
+### Security Options
+
+Banner:
+Found under `Interactive logon message text for users attempting to logon` and `Interactive logon message title for users attempting to logon`  
+![](https://github.com/liamb8/techjournal/blob/master/vmware_ET65rIXgQ6.png)
+
+### Ransomware Protection
+Founder under Windows Security --> Virus & Threat Protection --> Ransomware Protection  
+![](https://github.com/liamb8/techjournal/blob/master/vmware_w9nV2R4O4M.png)
