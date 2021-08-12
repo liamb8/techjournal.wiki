@@ -72,3 +72,19 @@ Found under `Interactive logon message text for users attempting to logon` and `
 ### Ransomware Protection
 Founder under Windows Security --> Virus & Threat Protection --> Ransomware Protection  
 ![](https://github.com/liamb8/techjournal/blob/master/vmware_w9nV2R4O4M.png)
+
+### App Locker 
+
+`sc config appidsvc start= auto` - Allows the Local Security Policy to automatically start after a reboot  
+To enforce rules set all rules in the config for AppLocker in Local Security Policy to Enforce.  
+![](https://github.com/liamb8/techjournal/blob/master/vmware_QS5W3bRG07.png)
+### Rules
+
+Make sure to add the default rules for Package app Rules otherwise no applications will be able to run and the search and start bar are unusable.  
+Below is a picture of adding the default rules.  
+![](https://github.com/liamb8/techjournal/blob/master/vmware_DCe3FC0ZP0.png)  
+
+To allow applications be run in a certain folder add a rule to the Executable Rules with the Action of `Allow` and the group of `Everyone` and then set the path to `C:\Users\*\Downloads\Apps\*` which is the directory applications are allowed to run in.  
+
+
+
