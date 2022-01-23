@@ -9,4 +9,4 @@ Below are links to the various classes that I've taken throughout my years as a 
 * [Windows and Linux Hardening](https://github.com/liamb8/techjournal/wiki/Windows-and-Linux-Hardening)
 * [Networking](https://github.com/liamb8/networking/wiki/Tech-Journal)
 * [Sys Admin II](https://github.com/liamb8/sys265)
-* [Systems Security](https://github.com/liamb8/sec440)
+* [Systems Security](https://github.com/liamb8/sec440/wiki)
