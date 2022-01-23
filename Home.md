@@ -1,7 +1,12 @@
-Welcome to the techjournal wiki!
+Below are links to the various classes that I've taken throughout my years as a student at Champlain College. All of them provide documentation towards what I've learned in each of my classes and my progress as a student learning about Cybersecurity. 
 
+## Senior Year Capstone Project:
+* [CyberPatriot CyberLabs Project](https://github.com/liamb8/capstone)
 
-Classwork Documentation:
+## Classwork Documentation:
 * [Ethical Hacking](https://github.com/liamb8/techjournal/wiki/Ethical-Hacking)
-* [Network and Security Controls - SEC-350](https://github.com/liamb8/techjournal/wiki/SEC-350)
-* [Windows and Linux Hardening - SEC-300](https://github.com/liamb8/techjournal/wiki/Windows-and-Linux-Hardening)
+* [Network and Security Controls](https://github.com/liamb8/techjournal/wiki/SEC-350)
+* [Windows and Linux Hardening](https://github.com/liamb8/techjournal/wiki/Windows-and-Linux-Hardening)
+* [Networking](https://github.com/liamb8/networking/wiki/Tech-Journal)
+* [Sys Admin II](https://github.com/liamb8/sys265)
+* [Systems Security](https://github.com/liamb8/sec440)
