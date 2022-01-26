@@ -4,9 +4,10 @@ Below are links to the various classes that I've taken throughout my years as a 
 * [CyberPatriot CyberLabs Project](https://github.com/liamb8/capstone)
 
 ## Classwork Documentation:
-* [Ethical Hacking](https://github.com/liamb8/techjournal/wiki/Ethical-Hacking)
+* [Enterprise Virtualization](https://github.com/liamb8/sys350/wiki)
+* [Systems Security](https://github.com/liamb8/sec440/wiki)
 * [Network and Security Controls](https://github.com/liamb8/techjournal/wiki/SEC-350)
+* [Ethical Hacking](https://github.com/liamb8/techjournal/wiki/Ethical-Hacking)
+* [Sys Admin II](https://github.com/liamb8/sys265)
 * [Windows and Linux Hardening](https://github.com/liamb8/techjournal/wiki/Windows-and-Linux-Hardening)
 * [Networking](https://github.com/liamb8/networking/wiki/Tech-Journal)
-* [Sys Admin II](https://github.com/liamb8/sys265)
-* [Systems Security](https://github.com/liamb8/sec440/wiki)
