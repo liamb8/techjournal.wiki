@@ -8,6 +8,6 @@ Below are links to the various classes that I've taken throughout my years as a 
 * [Systems Security](https://github.com/liamb8/sec440/wiki)
 * [Network and Security Controls](https://github.com/liamb8/techjournal/wiki/SEC-350)
 * [Ethical Hacking](https://github.com/liamb8/techjournal/wiki/Ethical-Hacking)
-* [Sys Admin II](https://github.com/liamb8/sys265)
+* [Sys Admin II](https://github.com/liamb8/sys265/wiki)
 * [Windows and Linux Hardening](https://github.com/liamb8/techjournal/wiki/Windows-and-Linux-Hardening)
 * [Networking](https://github.com/liamb8/networking/wiki/Tech-Journal)
