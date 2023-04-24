@@ -111,5 +111,3 @@ Executes command with separation using &
 `system($cmd1 .' '.$pass)`  
 `?>`  
 Passes the directory /etc/passwd using base64 then decodes it and passes the command into the system function    
-
-# **Lab 10-1**
