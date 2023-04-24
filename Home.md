@@ -1,7 +1,7 @@
 Below are links to the various classes that I've taken throughout my years as a student at Champlain College. All of them provide documentation towards what I've learned in each of my classes and my progress as a student learning about Cybersecurity. 
 
 ## Senior Year Capstone Project:
-* [CyberPatriot CyberLabs Project](https://github.com/liamb8/capstone)
+* [Unix Test Lab Guide Project](https://github.com/ethanallis/UTLGCapstone)
 
 ## Classwork Documentation:
 * [Enterprise Virtualization](https://github.com/liamb8/sys350/wiki)
