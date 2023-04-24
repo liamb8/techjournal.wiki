@@ -11,3 +11,4 @@ Below are links to the various classes that I've taken throughout my years as a 
 * [Sys Admin II](https://github.com/liamb8/sys265/wiki)
 * [Windows and Linux Hardening](https://github.com/liamb8/techjournal/wiki/Windows-and-Linux-Hardening)
 * [Networking](https://github.com/liamb8/networking/wiki/Tech-Journal)
+* [Cloud Admin and Deploy](https://github.com/liamb8/CloudAdmin-Deploy/blob/main/%23%20Final%20Project%20Lab.md)
