@@ -1,4 +1,4 @@
-Below are links to the various classes that I've taken throughout my years as a student at Champlain College. All of them provide documentation towards what I've learned in each of my classes and my progress as a student learning about Cybersecurity. 
+Cybersecurity has been my focus throughout my academic journey at Champlain College. The links below provide a comprehensive overview of my growth and mastery in the field, showcasing a diverse range of classwork examples. Hosted on my GitHub, these documents encapsulate the key learnings, skills, and competencies I've developed over the years, exemplifying my commitment to becoming a proficient cybersecurity professional.
 
 ## Senior Year Capstone Project:
 * [Unix Test Lab Guide Project](https://github.com/ethanallis/UTLGCapstone)
